@@ -4,16 +4,15 @@
 #   make test        - build and run host tests (uses modern cc)
 #   make clean
 #
-# On A/UX (SE/30 or QEMU guest):
+# On A/UX or other vintage Unix:
 #   Use the native cc or gcc 2.7.2.3.
 #   Example:
 #     cc -I. -o fdo_test fdo_test.c fdo.c
 #     ./fdo_test
 #
 # The codec is pure computation (no sockets, no syscalls in the core).
-# It follows the K&R-in-.c / ANSI-prototypes-in-.h pattern from
-# se30/auxagent so it builds with the old compiler while remaining
-# readable.
+# It keeps to the K&R-in-.c / ANSI-prototypes-in-.h pattern so it
+# builds with old compilers while remaining readable.
 #
 # "Compiler" here means fdo_compile_frames (encode list of frames to bytes).
 # "Decompiler" means fdo_decode (bytes to list of frames).

@@ -11,7 +11,7 @@
  *  - for self-generated full-style output, byte parity after decode+encode
  *
  * For A/UX: this test builds and runs on the host to certify the code.
- * A minimal version without file I/O can be run on the SE/30 after cross
+ * A minimal version without file I/O can be run on vintage hardware after cross
  * or native build.
  */
 

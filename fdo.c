@@ -5,7 +5,7 @@
  * Aims for exact byte parity with the Java reference implementation
  * when using equivalent inputs (esp. full-style encoding).
  *
- * Follows se30 C style: K&R defs for implementation functions,
+ * Style: K&R defs for implementation functions,
  * ANSI prototypes only in the header, explicit casts, (void) for
  * unchecked calls, plain C, no emojis, minimal deps.
  */

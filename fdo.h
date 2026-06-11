@@ -10,7 +10,7 @@
  * Style: portable C89, compiles with gcc 2.7.2.3 on A/UX and modern hosts.
  * Prototypes are ANSI in the header; K&R definitions are used in the .c
  * for maximum compatibility with the ancient compiler, following the
- * patterns in se30/auxagent.
+ * conventions of vintage A/UX toolchains.
  *
  * Encoding: supports all styles (FULL preferred for compiler output parity).
  * Decoding: supports all 8 styles + large atom reassembly (UNI 4/5/6).

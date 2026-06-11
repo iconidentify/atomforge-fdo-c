@@ -6,10 +6,10 @@ Object) binary codec: a "compiler" (atom frame list to bytes) and a
 
 This is the C sibling of [atomforge-fdo-java](https://github.com/iconidentify/atomforge-fdo-java),
 with verified byte-for-byte parity against the Java reference encoder. It
-exists so that C programs - including ones running on a Macintosh SE/30
-under A/UX 3.1.1 with gcc 2.7.2.3 - can generate and consume FDO byte
-streams when talking to [Dialtone](https://dialtone.live) or anything else
-that speaks the classic AOL protocol stack.
+exists so that C programs - including ones on vintage m68k Unix systems
+with pre-ANSI-era toolchains - can generate and consume FDO byte streams
+when talking to [Dialtone](https://dialtone.live) or anything else that
+speaks the classic AOL protocol stack.
 
 Used in production by [dialc](https://github.com/iconidentify/dialc), a
 full-screen terminal AOL client in C89.
@@ -140,7 +140,7 @@ original bytes). A small corpus subset ships in this repo; the full 3700+
 file corpus lives in atomforge-fdo-java's test resources, and the same
 driver picks it up automatically when run from that tree.
 
-A/UX (SE/30 or QEMU):
+A/UX or other vintage Unix:
 
 ```
 cc -I. -o fdo_test fdo_test.c fdo.c
